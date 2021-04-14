@@ -7,3 +7,4 @@ Welcome to the vscode-pull-request-azdo wiki!
     - [Add Reviewers](https://github.com/ankitbko/vscode-pull-request-azdo/wiki/Add-Reviewers)
     - [Associate Work Items](https://github.com/ankitbko/vscode-pull-request-azdo/wiki/Associate-Work-Item-to-PR)
     - [Suggest Edit](https://github.com/ankitbko/vscode-pull-request-azdo/wiki/Suggest-Edit)
+    - [Diff Options](https://github.com/ankitbko/vscode-pull-request-azdo/wiki/Diff-Options:-HEAD-vs-Merge-Base)
