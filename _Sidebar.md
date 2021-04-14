@@ -1,1 +1,1 @@
-Here are different features supported by the extension
+# Features
