@@ -1,5 +1,3 @@
-# Suggest Edit
-
 ## Context
 
 Azure DevOps contains [Suggestions](https://devblogs.microsoft.com/devops/introducing-the-new-pull-request-experience-for-azure-repos/#add-suggested-changes-and-commit-within-a-pull-request) but this is mainly used for small syntax fix or typos. However, in most cases of refactoring the code changes are not contained to a single or consecutive lines. There is no good way to suggest edits that span multiple lines or files to the author of PR.
